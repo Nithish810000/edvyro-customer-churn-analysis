@@ -1,0 +1,5 @@
+payment_method,customers,churned,churn_rate_pct
+Bank Transfer,3,0,0.0
+Credit Card,6,2,33.333333333333336
+Debit Card,2,2,100.0
+UPI,4,3,75.0
