@@ -1,0 +1,12 @@
+field,type,meaning,validation_or_assumption
+customer_id,string,Synthetic customer identifier; not a measure,Unique; CUST- followed by digits
+gender,string,Gender as supplied,Female or Male in this sample; no inference beyond supplied categories
+age,int64,Age in years,Integer 0–120 plausibility screen
+tenure_months,int64,Completed months since signup,Nonnegative integer
+subscription_type,string,Subscription tier,"Basic, Pro, Enterprise"
+monthly_charge,float64,Fictional monthly charge; INR per guide,Nonnegative
+total_charge,float64,Recorded total charge; assumed same currency,Nonnegative; no independent billing history supplied
+contract_type,string,Contract term from CSV,"Month-to-Month, One Year, Two Year"
+support_tickets,int64,Ticket count in previous 90 days per guide,Nonnegative integer
+payment_method,string,Recorded payment method,"Credit Card, Debit Card, Bank Transfer, UPI"
+churned,string,Customer left in unspecified observation period,Yes / No; period dates not supplied
