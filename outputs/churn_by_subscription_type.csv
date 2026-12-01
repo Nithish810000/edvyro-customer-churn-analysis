@@ -1,0 +1,4 @@
+subscription_type,customers,churned,churn_rate_pct
+Basic,7,5,71.42857142857143
+Enterprise,4,0,0.0
+Pro,4,2,50.0
