@@ -1,0 +1,12 @@
+column,dtype,missing,unique
+CustomerID,object,0,15
+Gender,object,0,2
+Age,int64,0,15
+TenureMonths,int64,0,15
+SubscriptionType,object,0,3
+MonthlyCharges,float64,0,3
+TotalCharges,float64,0,15
+ContractType,object,0,3
+SupportTickets,int64,0,7
+PaymentMethod,object,0,4
+Churn,object,0,2
