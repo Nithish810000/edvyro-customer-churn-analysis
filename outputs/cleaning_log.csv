@@ -1,0 +1,7 @@
+action,affected,reason
+Rename columns,11,Consistent snake_case; values unchanged
+Trim whitespace,0,Standardize strings
+Remove exact duplicates,0,Prevent duplicate counting
+Impute missing values,0,None present; no imputation
+Remove/cap outliers,0,No evidence of invalid extremes
+Delete conflicting IDs,0,No conflicts; assertion would stop on conflict
